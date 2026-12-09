@@ -40,7 +40,7 @@ Both models were trained for 15 epochs using pre-trained ImageNet ResNet-50 back
 ```text
 Car-Damage-Severity-Assessment/
 ├── app.py                                # Streamlit web application
-├── CarDamageDataset.ipynb                # End-to-end training, evaluation & Grad-CAM notebook
+├── CarDamageDataset(GradCAM).ipynb       # End-to-end training, evaluation & Grad-CAM notebook
 ├── models/
 │   ├── model1_damage_type_resnet50.pth   # Trained weights for Damage Type model
 │   └── model2_severity_resnet50.pth      # Trained weights for Severity model
